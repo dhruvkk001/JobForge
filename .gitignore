@@ -1,0 +1,101 @@
+# ==========================================
+# .NET Build Output
+# ==========================================
+[Bb]in/
+[Oo]bj/
+TestResults/
+artifacts/
+[Dd]ebug/
+[Rr]elease/
+publish/
+
+# ==========================================
+# Visual Studio
+# ==========================================
+.vs/
+*.user
+*.suo
+*.rsuser
+*.sln.docstates
+*.userosscache
+*.sln.ide
+
+# ==========================================
+# VS Code
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ==========================================
+# JetBrains Rider / ReSharper
+# ==========================================
+.idea/
+_ReSharper*/
+*.DotSettings.user
+*.sln.iml
+
+# ==========================================
+# NuGet
+# ==========================================
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+
+# ==========================================
+# Test Coverage
+# ==========================================
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+*.trx
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+
+# ==========================================
+# Temporary Files
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+Thumbs.db
+.DS_Store
+
+# ==========================================
+# Local Database Files
+# ==========================================
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Secrets and Environment Variables
+# ==========================================
+.env
+.env.*
+!.env.example
+
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# ==========================================
+# Docker Overrides
+# ==========================================
+docker-compose.override.yml
+
+# ==========================================
+# Generated Files
+# ==========================================
+Generated/

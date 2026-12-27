@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JobForge.Api/JobForge.Api.csproj" />
+    <Project Path="src/JobForge.Core/JobForge.Core.csproj" />
+    <Project Path="src/JobForge.Worker/JobForge.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JobForge.Tests/JobForge.Tests.csproj" />
+  </Folder>
+</Solution>
